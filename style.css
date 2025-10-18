@@ -1,0 +1,17 @@
+body{
+    background-color: black;
+    color:white;
+}
+input{
+    background-color: transparent;
+    width:30%;
+    color:white;
+    height:20px;
+    border:1px solid white;
+}
+#table,#table td{
+    border:1px solid white;
+    border-collapse:collapse;
+  padding:10px;
+  margin:10px;
+}
